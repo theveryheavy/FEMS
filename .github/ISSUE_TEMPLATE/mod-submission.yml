@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Mod additions and updates must be submitted as pull requests under `mods/<unique-mod-id>/`. This issue form is for questions or reporting a problem with an existing listing; it does not submit or publish a mod.
+        Submit, update, or remove a mod listing with a pull request under `mods/<unique-mod-id>/`. Use this form for questions or reports; it does not submit a mod.
   - type: dropdown
     id: request-type
     attributes:
@@ -16,7 +16,7 @@ body:
         - Question about submitting a mod pull request
         - Report a broken mod listing
         - Report a potentially malicious mod
-        - Request removal of an existing listing
+        - Ask how to remove a listing
     validations:
       required: true
   - type: input

@@ -1,39 +1,28 @@
 # FEMS - False Echo Modding Suite
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/theveryheavy/FEMS?display_name=tag)](https://github.com/theveryheavy/FEMS/releases)
-[![Contributors](https://img.shields.io/github/contributors/theveryheavy/FEMS)](https://github.com/theveryheavy/FEMS/graphs/contributors)
+[![Release](https://img.shields.io/badge/Release-not%20published-lightgrey)](https://github.com/theveryheavy/FEMS/releases)
 
-FEMS is a community modding suite for **False Echo**. The goal is to give players and mod authors a place to make, share, and find mods.
+[Report a problem](https://github.com/theveryheavy/FEMS/issues) · [Ask a question](https://github.com/theveryheavy/FEMS/discussions)
 
-## Status
+## Overview
 
-FEMS is not ready to download yet. The plan is to make it a Windows application distributed as `.exe` files. Users shouldn't have to install Python or set up dependencies themselves; FEMS will handle what it needs. There is no installer or executable available today.
+FEMS is a planned Windows application for making and managing mods for **False Echo**. The project also keeps a community mod list so players can find mods and their authors' download pages.
 
-The application source isn't in this repository right now. This repository contains project information and the community mod-listing process.
+## Availability
 
-## Get started
+FEMS isn't ready to download. The plan is to distribute Windows `.exe` files; users won't need to install Python or set up dependencies. The application source isn't in this repository yet.
 
-There is nothing to install yet. When a Windows build is ready, it will be announced on [Releases](https://github.com/theveryheavy/FEMS/releases).
+## Mod listings
 
-## Submit a mod
+Add or update a listing with a pull request under [`mods/`](mods/README.md). FEMS doesn't host mod downloads, and there isn't an in-app catalog yet.
 
-Mods are added to the repository through pull requests to [`mods/`](mods/README.md). Read the guide there before opening a PR. Issues are for questions and reports, not mod submissions.
+## Contributing
 
-Each mod author keeps ownership of their work and chooses its license. A listing doesn't mean FEMS hosts, checks, or endorses the mod.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [mod listing guide](mods/README.md). Report bugs through [GitHub Issues](https://github.com/theveryheavy/FEMS/issues); ask general questions in [Discussions](https://github.com/theveryheavy/FEMS/discussions).
 
-## Project information
+## Credits and license
 
-- [Project documentation](docs/README.md)
-- [Mod listing guide](mods/README.md)
-- [Contributing](CONTRIBUTING.md)
-- [Changelog](CHANGELOG.md)
-- [Support](SUPPORT.md)
-- [Security](SECURITY.md)
-- [AI assistance](AI-ASSISTANCE.md)
+DeepSeek V4.1 Flash and GPT-6 Luna helped with coding and documentation. GitHub Copilot helped edit this repository. See the [AI assistance note](AI-ASSISTANCE.md).
 
-## License
-
-The FEMS project is licensed under the [MIT License](LICENSE), with copyright attributed to The Heavy. This does not change the license of any community mod or third-party material. Only submit material you have the right to share. See [third-party notices](THIRD-PARTY-NOTICES.md) and [contribution guidance](CONTRIBUTING.md#licensing).
-
-FEMS is an unofficial community project. False Echo and its game content belong to their respective owners.
+FEMS is an unofficial community project. Its project files use the [MIT License](LICENSE), which doesn't apply to community mods or third-party material. False Echo and its game content belong to their respective owners.
