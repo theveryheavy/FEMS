@@ -1,9 +1,3 @@
-# Python build/cache output
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-
 # Game files and local data
 False Echo.exe
 data.win

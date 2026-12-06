@@ -1,12 +1,15 @@
 # Changelog
 
-There are no FEMS application releases yet.
+FEMS 0.0.1 was first packaged on 2026-12-06. No GitHub Release or executable is published here.
 
-## Unreleased
+## 0.0.1
 
-- Added instructions for submitting and reviewing mod listings through pull requests.
-- Removed the toolkit source from the current repository while the Windows app is being prepared.
+- Added a Windows executable with player commands, installer, F8 overlay, and mod authoring commands.
+- Added `.femod` packages and package validation.
+- Added support for Steam App `5072320`, Steam build `26889447`, and game version `0.9.9.7`.
+- Added SHA-256 checks for `False Echo.exe` and `data.win`.
+- Added backups and uninstall restoration.
+- Added texture, sprite, shader, sound, and content-table replacement where the profile supports it.
+- Fixed fullscreen overlay lifecycle and game-window detection issues.
 
-## Release process
-
-When releases begin, FEMS will use Semantic Versioning (`MAJOR.MINOR.PATCH`). Maintainers will publish releases manually and note new features, fixes, and breaking changes. No release or executable is available yet.
+FEMS 0.0.1 cannot add new engine resources or executable day slots. It cannot patch arbitrary native game code.

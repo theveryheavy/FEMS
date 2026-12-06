@@ -1,15 +1,28 @@
 # FEMS documentation
 
-FEMS is planned as a Windows app for making and managing False Echo mods. It isn't available to download yet, so installation and user guides will be written when there's an app to document.
+FEMS is a Windows mod manager for False Echo Demo. Source code and downloadable releases are not published in this repository.
 
-## Submit a mod
+## Current build
 
-Add or update a mod listing with a pull request in [`mods/`](../mods/README.md). The mod guide explains the folder and `mod.json` format. FEMS doesn't host mod downloads.
+FEMS 0.0.1 supports Steam App `5072320`, Steam build `26889447`, and game version `0.9.9.7`. FEMS checks the exact SHA-256 hashes of `False Echo.exe` and `data.win`. Steam build IDs are used for discovery, not as the compatibility check.
 
-## Help
+## Mod packages
 
-Report bugs through [GitHub Issues](https://github.com/theveryheavy/FEMS/issues), ask questions in [Discussions](https://github.com/theveryheavy/FEMS/discussions), or see [SUPPORT.md](../SUPPORT.md).
+A `.femod` is a ZIP package with a `mod.json` manifest and files under `content/`, `assets/`, or `media/`. FEMS validates ZIP paths, package checksums, dependencies, conflicts, load order, and every changed payload before installing it.
 
-## Documentation website
+FEMS can replace existing content tables, texture pages, sprite frames, shader stages, and sound entries. It cannot add new engine resources, add a compiled executable day slot, patch arbitrary native code, or replace unsupported resource types.
 
-There's no website yet. If the docs grow, [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) can turn Markdown files into a site hosted on GitHub Pages.
+There is no official mod catalogue yet. Mod authors distribute and support their own packages.
+
+## Safety
+
+FEMS does not run code from mods or collect telemetry. The installer verifies the supported game build, stages changes, backs up managed files, and can restore the originals through `FEMS.exe uninstall`.
+
+The F8 panel appears only over a fullscreen game that owns the foreground. It closes itself in windowed mode or when another window becomes active.
+
+## More information
+
+- [Contributing](../CONTRIBUTING.md)
+- [Changelog](../CHANGELOG.md)
+- [Security](../SECURITY.md)
+- [Support](../SUPPORT.md)

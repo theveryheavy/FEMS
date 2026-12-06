@@ -1,11 +1,13 @@
-# Security policy
-
-## Reporting a vulnerability
-
-Please do not report exploitable vulnerabilities in a public issue. Private vulnerability reporting is enabled for this repository. Use GitHub's **Report a vulnerability** option in the repository's **Security** tab to send a private report. Include affected versions or commits, impact, and concise reproduction details. Avoid including real user data or secrets.
-
-We'll review reports privately and work with the reporter on a fix and disclosure. We don't have a guaranteed response time.
+# Security
 
 ## Supported versions
 
-No FEMS application release has been published, so there are no released versions with defined security support at this time. Report issues affecting the current `main` branch through the private route above.
+No FEMS release is published here. Security fixes are intended for the newest FEMS release.
+
+## Reporting a vulnerability
+
+Use GitHub's private **Report a vulnerability** form in the Security tab. Don't open a public issue for an exploit or vulnerability.
+
+Include the FEMS version, Steam build ID, affected file or package, and a minimal reproduction. Don't attach `False Echo.exe`, `data.win`, extracted assets, or game-derived `.femod` packages.
+
+FEMS reads untrusted ZIP archives and patches game files. Reports about path escapes, unsafe writes, parser crashes or hangs, unbounded allocation, checksum failures, or mod code execution are relevant.
